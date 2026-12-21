@@ -1,5 +1,7 @@
 # Vanilla JavaScript Chat Application using Cloudflare Workers AI
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 A web based chat interface built on [Cloudflare Pages](https://pages.cloudflare.com) that allows for exploring [Text Generation models](https://developers.cloudflare.com/workers-ai/models/#text-generation) on [Cloudflare Workers AI](https://developers.cloudflare.com/workers-ai/). Design is built using [tailwind](https://tailwindcss.com/).
 
 [<img src="https://img.youtube.com/vi/5UTExUQ8Fwo/0.jpg">](https://youtu.be/5UTExUQ8Fwo "Workers AI - Getting Started - Vanilla Chat App")
@@ -76,3 +78,8 @@ npx wrangler ai models --json | jq '
   .ga |= sort
 '
 ```
+
+## License
+
+Licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc/blob/main/LICENSE), copyright 2026 Quentin Mouilhaud. Full text: [LICENSE](./LICENSE). MIT-style terms for everyone except Anthropic, PBC and its affiliates; source-available, not OSI open source.
+
